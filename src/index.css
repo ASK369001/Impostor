@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-pink: #FF00FF;
+  --color-neon-blue: #4400FF;
+  --color-neon-green: #00FF00;
+  --color-neon-purple: #9D00FF;
+  
+  --font-funky: "Fredoka One", cursive;
+  
+  --animate-bounce-fast: bounce 0.5s infinite;
+  --animate-pulse-fast: pulse 0.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@layer base {
+  body {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+/* Custom Utilities if needed */
+.text-stroke {
+  -webkit-text-stroke: 1px black;
+}
